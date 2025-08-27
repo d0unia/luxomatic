@@ -1,0 +1,14 @@
+{
+  "name": "scormific-figma-plugin",
+  "version": "1.0.0",
+  "description": "SCORM Designer for Figma - Create interactive learning modules",
+  "main": "code.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.75.0",
+    "typescript": "^4.9.5"
+  }
+}
